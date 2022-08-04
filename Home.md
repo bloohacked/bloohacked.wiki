@@ -1,1 +1,2 @@
 Welcome to bloohacked please drag this link to your bookmarks
+[bloohacked](javascript:x=document.createElement("script");x.src="https://cdn.jsdelivr.net/gh/bloohacked/bloohacked@e35cffde41ba1dfa8508e4aace36872bbdfa115a/main.js";document.getElementsByTagName("head")[0].appendChild(x); )
